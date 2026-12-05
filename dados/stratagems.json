@@ -1,0 +1,602 @@
+[
+  {
+    "arquivo_imagem": "Orbital_Strike_Stratagem_Fallback_Icon_Background.svg",
+    "nome_stratagem": "Orbital Confetti",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Orbital_Precision_Strike_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Orbital Precision Strike",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Orbital_Gatling_Barrage_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Orbital Gatling Barrage",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Orbital_Gas_Strike_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Orbital Gas Strike",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Orbital_120mm_HE_Barrage_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Orbital 120mm HE Barrage",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Orbital_Airburst_Strike_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Orbital Airburst Strike",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Orbital_Smoke_Strike_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Orbital Smoke Strike",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Orbital_EMS_Strike_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Orbital EMS Strike",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Left.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Orbital_380mm_HE_Barrage_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Orbital 380mm HE Barrage",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Orbital_Walking_Barrage_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Orbital Walking Barrage",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Orbital_Laser_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Orbital Laser",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Orbital_Napalm_Barrage_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Orbital Napalm Barrage",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Orbital_Railcannon_Strike_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Orbital Railcannon Strike",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Eagle_Stratagem_Fallback_Icon_Background.svg",
+    "nome_stratagem": "Eagle Fly By",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Eagle_Gas_Airstrike_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Eagle Gas Airstrike",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Left.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Eagle_Strafing_Run_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Eagle Strafing Run",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Eagle_Airstrike_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Eagle Airstrike",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Eagle_Cluster_Bomb_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Eagle Cluster Bomb",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Eagle_Smoke_Strike_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Eagle Smoke Strike",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Eagle_Napalm_Airstrike_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Eagle Napalm Airstrike",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Eagle_110mm_Rocket_Pods_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Eagle 110mm Rocket Pods",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "Eagle_500kg_Bomb_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Eagle 500kg Bomb",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Machine_Gun_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "MG-43 Machine Gun",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Expendable_Anti-Tank_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "EAT-17 Expendable Anti-Tank",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Stalwart_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "M-105 Stalwart",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "Laser_Cannon_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "LAS-98 Laser Cannon",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "Anti-Materiel_Rifle_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "APW-1 Anti-Materiel Rifle",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Recoilless_Rifle_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "GR-8 Recoilless Rifle",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "Grenade_Launcher_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "GL-21 Grenade Launcher",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Flamethrower_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "FLAM-40 Flamethrower",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Heavy_Machine_Gun_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "MG-206 Heavy Machine Gun",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Autocannon_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "AC-8 Autocannon",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Arc_Thrower_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "ARC-3 Arc Thrower",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "Quasar_Cannon_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "LAS-99 Quasar Cannon",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Airburst_Rocket_Launcher_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "RL-77 Airburst Rocket Launcher",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Commando_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "MLS-4X Commando",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Spear_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "FAF-14 Spear",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Railgun_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "RS-422 Railgun",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "W.A.S.P._Launcher_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "StA-X3 W.A.S.P. Launcher",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Apex_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "AMW-20 Apex",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "Breaching_Hammer_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "CQC-20 Breaching Hammer",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Left.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Bullet_Storm_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "MGX-42 Bullet Storm",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "Epoch_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "PLAS-45 Epoch",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Speargun_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "S-11 Speargun",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Leveller_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "EAT-411 Leveller",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Expendable_Napalm_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "EAT-700 Expendable Napalm",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "Defoliation_Tool_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "CQC-9 Defoliation Tool",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "De-Escalator_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "GL-52 De-Escalator",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Sterilizer_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "TX-41 Sterilizer",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "C4_Pack_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "B/MD C4 Pack",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Solo_Silo_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "MS-11 Solo Silo",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Cremator_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "B/FLAM-80 Cremator",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "One_True_Flag_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "CQC-1 One True Flag",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Belt-Fed_Grenade_Launcher_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "GL-28 Belt-Fed Grenade Launcher",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Maxigun_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "M-1000 Maxigun",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Nova_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "LAS-44 Nova",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Meltagun_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "40-K Meltagun",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Left.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Supply_Pack_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "B-1 Supply Pack",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Jump_Pack_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "LIFT-850 Jump Pack",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Ballistic_Shield_Backpack_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "SH-20 Ballistic Shield Backpack",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "Guard_Dog_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "AX/AR-23 Guard Dog",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Rover_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "AX/LAS-5 Rover",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Shield_Generator_Pack_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "SH-32 Shield Generator Pack",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Left.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Directional_Shield_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "SH-51 Directional Shield",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Hot_Dog_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "AX/FLAM-75 Hot Dog",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "Portable_Hellbomb_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "B-100 Portable Hellbomb",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "K-9_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "AX/ARC-3 K-9",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "Hover_Pack_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "LIFT-860 Hover Pack",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Dog_Breath_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "AX/TX-13 Dog Breath",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Warp_Pack_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "LIFT-182 Warp Pack",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Incinerator_FRV_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "M-104 Incinerator FRV",
+    "combinacao_setas": "Stratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Maelstrom_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "TD-110 Maelstrom",
+    "combinacao_setas": "Stratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Emancipator_Exosuit_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "EXO-49 Emancipator Exosuit",
+    "combinacao_setas": "Stratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Patriot_Exosuit_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "EXO-45 Patriot Exosuit",
+    "combinacao_setas": "Stratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Supply_FRV_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "M-103 Supply FRV",
+    "combinacao_setas": "Stratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Fast_Recon_Vehicle_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "M-102 Gunner FRV",
+    "combinacao_setas": "Stratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Bastion_MK_XVI_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "TD-220 Bastion MK XVI",
+    "combinacao_setas": "Stratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Breakthrough_Exosuit_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "EXO-55 Breakthrough Exosuit",
+    "combinacao_setas": "Stratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Lumberer_Exosuit_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "EXO-51 Lumberer Exosuit",
+    "combinacao_setas": "Stratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Left.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Machine_Gun_Sentry_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "A/MG-43 Machine Gun Sentry",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Gatling_Sentry_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "A/G-16 Gatling Sentry",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "Autocannon_Sentry_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "A/AC-8 Autocannon Sentry",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Mortar_Sentry_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "A/M-12 Mortar Sentry",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Rocket_Sentry_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "A/MLS-4X Rocket Sentry",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "Tesla_Tower_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "A/ARC-3 Tesla Tower",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "EMS_Mortar_Sentry_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "A/M-23 EMS Mortar Sentry",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Laser_Sentry_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "A/LAS-98 Laser Sentry",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Flame_Sentry_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "A/FLAM-40 Flame Sentry",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Gas_Mortar_Sentry_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "A/GM-17 Gas Mortar Sentry",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "Anti-Personnel_Minefield_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "MD-6 Anti-Personnel Minefield",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Incendiary_Mines_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "MD-I4 Incendiary Mines",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Left.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Anti-Tank_Mines_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "MD-17 Anti-Tank Mines",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Shield_Generator_Relay_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "FX-12 Shield Generator Relay",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Left.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "HMG_Emplacement_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "E/MG-101 HMG Emplacement",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Left.svg"
+  },
+  {
+    "arquivo_imagem": "Grenadier_Battlement_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "E/GL-21 Grenadier Battlement",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Gas_Mines_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "MD-8 Gas Mines",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Left.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Anti-Tank_Emplacement_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "E/AT-12 Anti-Tank Emplacement",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Reinforce_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Reinforce",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Left.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Resupply_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Resupply",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "SOS_Beacon_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "SoS Beacon",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Eagle_Rearm_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Eagle Rearm",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Call_In_Super_Destroyer_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Call In Super Destroyer",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Left.svgStratagem Arrow Right.svg"
+  },
+  {
+    "arquivo_imagem": "Drill_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Tectonic Drill",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Cargo_Container_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Cargo Container",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Drill_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Activate E-711 Extraction Drill",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Drill_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Aquifer Drill",
+    "combinacao_setas": "Stratagem Arrow Left.svgStratagem Arrow Left.svgStratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Cargo_Container_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Portable Comms Relay",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Left.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Upload_Data_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Reinforcement Pods",
+    "combinacao_setas": "Stratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Tactical_Video_Camera_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Tactical Video Camera",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Left.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Drill_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Hive Breaker Drill",
+    "combinacao_setas": "Stratagem Arrow Left.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Dark_Fluid_Vessel_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Dark Fluid Vessel",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Hellbomb_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "NUX-223 Hellbomb",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Drill_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Prospecting Drill",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Seismic_Probe_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Seismic Probe",
+    "combinacao_setas": "Stratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Down.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Super_Earth_Flag_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Super Earth Flag",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Down.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Upload_Data_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "SSSD Delivery",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Upload_Data_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Upload Data",
+    "combinacao_setas": "Stratagem Arrow Left.svgStratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "Upload_Data_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "SSSD Delivery",
+    "combinacao_setas": "Stratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Down.svgStratagem Arrow Up.svgStratagem Arrow Up.svg"
+  },
+  {
+    "arquivo_imagem": "SEAF_Artillery_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "SEAF Artillery",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Up.svgStratagem Arrow Up.svgStratagem Arrow Down.svg"
+  },
+  {
+    "arquivo_imagem": "Orbital_Illumination_Flare_Stratagem_Icon_Background.svg",
+    "nome_stratagem": "Orbital Illumination Flare",
+    "combinacao_setas": "Stratagem Arrow Right.svgStratagem Arrow Right.svgStratagem Arrow Left.svgStratagem Arrow Left.svg"
+  }
+]
