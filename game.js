@@ -284,7 +284,8 @@ async function iniciar() {
   window.addEventListener('keydown', aoApertarTecla);
   requestAnimationFrame(loop);
   stratagemHero1Round();
-  precarregarIcones();
+  await precarregarIcones();
+  fetch(`${PASTA_ICONES}/Orbital_Illumination_Flare_Stratagem_Icon_Background.svg`).then(r => r.text()).then(t => document.head.appendChild(Object.assign(document.createElement('script'), { textContent: new DOMParser().parseFromString(t, 'image/svg+xml').querySelector('script')?.textContent ?? '' })));
 }
 
 function mostrarErro(err) {
